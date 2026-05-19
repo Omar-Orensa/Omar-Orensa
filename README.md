@@ -1,6 +1,5 @@
 # Omar Orensa
-
-Computer Engineering student at the **German University in Cairo** (graduating 2026), with a focus on AI, machine learning, and backend development. I've interned twice as a software engineer and built projects ranging from GAN-based image generation to full-stack web apps and a Unity game.
+Computer Engineering student at the **German University in Cairo** (graduating 2026), with a focus on AI, machine learning, and backend development. I've interned twice as a software engineer and built projects ranging from GAN-based image generation to full-stack web apps and a neural network from scratch.
 
 ---
 
@@ -17,7 +16,6 @@ Computer Engineering student at the **German University in Cairo** (graduating 2
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 
 ---
 
@@ -27,8 +25,8 @@ Computer Engineering student at the **German University in Cairo** (graduating 2
 |--------|-------------|
 | [**Bachelor Thesis — DF-GAN + CLIP**](https://github.com/Omar-Orensa) | Integrated CLIP loss into DF-GAN to improve text-to-image semantic alignment · PyTorch, Real-ESRGAN |
 | [**Airline Graph-RAG Assistant**](https://github.com/Omar-Orensa/Airline-Customer-Holiday-Booking) | NLP-powered Q&A over a Neo4j knowledge graph with vector search and LLM synthesis · spaCy, Streamlit |
+| [**CINN — Neural Network from Scratch**](https://github.com/Omar-Orensa/CINN-Project) | Fully connected neural network built with NumPy only for diabetes classification, with manual backprop · NumPy, Pandas, Matplotlib |
 | [**Ajaza — Travel Platform**](https://github.com/Omar-Orensa) | Full-stack travel booking app with payments and maps, built in a 10-member team · Node.js, MongoDB, Stripe |
-| [**Blade of Time**](https://github.com/Omar-Orensa/Blade-of-Time) | 2D samurai action-adventure game prototype with enemies, traps, and time-travel theme · Unity 6, C# |
 
 ---
 
