@@ -1,5 +1,5 @@
 # Omar Orensa
-Computer Engineering student at the **German University in Cairo** (graduating 2026), with a focus on AI, machine learning, and backend development. I've interned twice as a software engineer and built projects ranging from GAN-based image generation to full-stack web apps and a neural network from scratch.
+Computer Engineering graduate of the **German University in Cairo** (Class of 2026), with a focus on AI, machine learning, and backend development. I've interned twice as a software engineer and built projects ranging from GAN-based image generation to full-stack web apps and a neural network from scratch.
 
 ---
 
