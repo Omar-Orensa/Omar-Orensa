@@ -45,6 +45,7 @@ AI Engineer Intern at ITWorx and Computer Engineering graduate of the German Uni
 ## 🚀 Projects
 | Project | Description |
 |--------|-------------|
+| [**Job Digest: LLM Job Matcher**](https://github.com/Omar-Orensa/job-digest) | Daily pipeline that collects remote jobs, scores them against my CV with Claude Haiku, and emails a PDF digest · Python, Anthropic API, GitHub Actions |
 | [**Airline Graph-RAG Assistant**](https://github.com/Omar-Orensa/Airline-Customer-Holiday-Booking) | NLP-powered Q&A over a Neo4j knowledge graph with vector search and LLM synthesis · spaCy, Streamlit |
 | [**Bachelor Thesis: DF-GAN + CLIP**](https://github.com/Omar-Orensa/CLIP-Enhanced-DF-GAN) | Integrated CLIP loss into DF-GAN to improve text-to-image semantic alignment · PyTorch, Real-ESRGAN |
 | [**CINN: Neural Network from Scratch**](https://github.com/Omar-Orensa/CINN-Project) | Fully connected neural network built with NumPy only for diabetes classification, with manual backprop · NumPy, Pandas, Matplotlib |
