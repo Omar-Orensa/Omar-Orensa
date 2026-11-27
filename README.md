@@ -48,7 +48,7 @@ AI Engineer Intern at ITWorx and Computer Engineering graduate of the German Uni
 | [**Airline Graph-RAG Assistant**](https://github.com/Omar-Orensa/Airline-Customer-Holiday-Booking) | NLP-powered Q&A over a Neo4j knowledge graph with vector search and LLM synthesis · spaCy, Streamlit |
 | [**Bachelor Thesis: DF-GAN + CLIP**](https://github.com/Omar-Orensa/CLIP-Enhanced-DF-GAN) | Integrated CLIP loss into DF-GAN to improve text-to-image semantic alignment · PyTorch, Real-ESRGAN |
 | [**CINN: Neural Network from Scratch**](https://github.com/Omar-Orensa/CINN-Project) | Fully connected neural network built with NumPy only for diabetes classification, with manual backprop · NumPy, Pandas, Matplotlib |
-| **Ajaza: Travel Platform** | Full-stack travel booking app with payments and maps, built in a 10-member team · Node.js, MongoDB, Stripe |
+| [**Ajaza: Travel Platform**](https://github.com/Advanced-computer-lab-2024/Ajaza) | Full-stack travel booking app with payments and maps, built in a 10-member team · Node.js, MongoDB, Stripe |
 | [**Amazon Microservices Platform**](https://github.com/AdamAdham/29-ClusterChaos-Amazon) | Scalable multi-vendor marketplace with product catalogs, order management, and payment processing, built with a saga-based event-driven architecture in a 13-member team · Java, Spring Boot, Kubernetes |
 
 ---
