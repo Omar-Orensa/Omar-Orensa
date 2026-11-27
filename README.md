@@ -1,5 +1,5 @@
 # Omar Orensa
-Computer Engineering graduate of the **German University in Cairo** (Class of 2026), with a focus on AI, machine learning, and backend development. I've interned twice as a software engineer and built projects ranging from GAN-based image generation to full-stack web apps.
+AI Engineer Intern at ITWorx and Computer Engineering graduate of the German University in Cairo (Class of 2026, Excellent with Honors). I build LLM and Graph-RAG systems, AI agents, and the backend services that ship them, with projects ranging from GAN-based text-to-image generation to microservice platforms.
 
 ---
 
